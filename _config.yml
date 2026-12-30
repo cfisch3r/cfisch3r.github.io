@@ -119,6 +119,10 @@ defaults:
     values:
       layout: null
 
+# Jekyll skips dotfiles unless they are listed here
+include:
+  - .htaccess
+
 # Exclude these files from production site
 exclude:
   - Gemfile
