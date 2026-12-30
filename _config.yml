@@ -129,6 +129,7 @@ exclude:
   - CNAME
   - Vagrantfile
   - vendor/
+  - docs/
 
 # prose.io config
 prose:
