@@ -6,6 +6,7 @@ category: "Software Architecture"
 fb-img: /images/media/posts/adr-process.png
 ref: write_an_adr
 description: „The process of writing an ADR explained.“
+lang: en
 ---
 
 [Architecture Decision Records](https://github.com/joelparkerhenderson/architecture-decision-record) (ADRs) are not only a great way to keep track of the choices you make while evolving your product architecture. It also guides you and your team through the decision process when you face new architectural challenges. 

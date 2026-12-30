@@ -7,6 +7,7 @@ ref: aicodingassistant
 description: "An interim report on the real-world experiences of integrating AI into software development workflows"
 fb-img: /images/originals/posts/ai-coding-assistant-fb.png
 bigimg: /images/originals/posts/ai-coding-assistant-fb.png
+lang: en
 ---
 
 Like many software engineers, I've spent the last six months embracing AI coding assistants in my daily work. When GitHub Copilot and similar tools first entered our department, expectations were high. Management anticipated dramatic productivity increases, and many developers were excited about the promise of accelerated development cycles.

@@ -19,7 +19,7 @@ common-js:
 ---
 
 <!DOCTYPE html>
-<html lang="{{ page.locale }}">
+<html lang="{{ page.lang | default: page.locale | replace: '_', '-' }}">
 
   {% include head.html %}
 

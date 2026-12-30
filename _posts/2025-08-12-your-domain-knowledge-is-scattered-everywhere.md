@@ -7,6 +7,7 @@ ref: domainknowledgescattered
 description: "The missing step between discovery and implementation that prevents contradictory features and fragmented domain knowledge"
 fb-img: /images/originals/posts/business-engineer-workshop-model.png
 bigimg: /images/originals/posts/business-engineer-workshop-model.png
+lang: en
 ---
 
 Picture this: You're in a meeting room where your SEO expert is explaining new URL generation rules for your Web Content Management System. The developers are nodding along, taking notes. Everything seems clear until someone asks the obvious question: "How do these new rules interact with what we've already built?"

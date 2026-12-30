@@ -7,6 +7,7 @@ ref: learningloop
 description: "Accelerate learning with the Learning Loop"
 fb-img: /images/originals/posts/learning-loop-fb.png
 bigimg: /images/originals/posts/developer-before-chalkboard.png
+lang: en
 ---
 
 When I learned about TDD it boosted my productivity as a developer and made my professional life easier. By following this simple cycle, I was able to efficiently and effectively transform specifications into working software in an iterative manner. I've always wondered if there is something that supports the learning process in the same way, knowing it is also a crucial part of my job. As my career progressed, I accumulated practices that helped me speed up my learning. However, it wasn't until I read the book *"Get Better at Anything"* by Scott H. Young that all the pieces fitted into a picture that worked for me: **the Learning Loop**.

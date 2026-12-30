@@ -7,6 +7,7 @@ ref: estimationpracticalmethods
 description: "Practical estimation methods for DevOps teams with real-world implementation advice"
 fb-img: /images/originals/posts/estimation-guide-practical-methods-fb.png
 bigimg: /images/originals/posts/estimation-guide-header-background.png
+lang: en
 ---
 
 After exploring [the basics of software estimation]({% post_url 2024-04-27-developers-guide-to-software-estimation-the-basics %}) and understanding the [key elements]({% post_url 2024-05-31-developers-guide-to-software-estimation-key-elements %}) that make estimates valuable, it's time to get practical. You know the theory, you understand what good estimates should provide, but now you're sitting in your next sprint planning wondering: "Which estimation method should I actually use?"

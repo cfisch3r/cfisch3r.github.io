@@ -7,6 +7,7 @@ ref: estimationbasics
 description: "The basics of Software Estimation"
 fb-img: /images/originals/posts/estimation-guide-basics-fb.png
 bigimg: /images/originals/posts/estimation-guide-header-background.png
+lang: en
 ---
 
 Getting asked about estimations was my worst nightmare when I started my career as a software engineer.Writing software was easy for me because I was familiar with design patterns, architecture styles, and principles in software engineering. But when it came to giving a forecast for a new project, I was lost. Where should I start? Where should I end? What principles should I follow and what methods can I use? To make matters worse, there were high expectations for a sound estimate. It was often crucial to the profit of my company. But how can I provide a forecast that meets all expectations and is profound at the same time?

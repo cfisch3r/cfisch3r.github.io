@@ -7,6 +7,7 @@ ref: estimationkeyelements
 description: "The Key Elements of Software Estimation"
 fb-img: /images/originals/posts/estimation-guide-key-elements-fb.png
 bigimg: /images/originals/posts/estimation-guide-header-background.png
+lang: en
 ---
 
 The [first article]({% post_url 2024-04-27-developers-guide-to-software-estimation-the-basics %}) in this series covered the basics of software estimation and concluded that a systematic approach is preferable to wild guesses. But what are the key elements that make up a profound forecast, and how do they work? Those are the questions we will address in this article.

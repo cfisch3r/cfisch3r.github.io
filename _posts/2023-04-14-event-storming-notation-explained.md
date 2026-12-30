@@ -6,6 +6,7 @@ category: "Domain Driven Design"
 fb-img: /images/media/posts/Event-storming-elements-legend.excalidraw.png
 ref: eventstormingnotation
 description: "Event Storming Notation explained"
+lang: en
 ---
 
 In learning about event storming, the hardest part for me was memorizing the order in which the different card types appear along the time line. As a result, I usually carried a cheat sheet like this with me.

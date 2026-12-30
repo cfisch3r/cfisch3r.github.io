@@ -7,6 +7,7 @@ ref: testmaintenancetrap
 description: "How to reduce test maintenance burden while maintaining quality standards through strategic testing approaches"
 fb-img: /images/originals/posts/maintenance-trap.png
 bigimg: /images/originals/posts/maintenance-trap.png
+lang: en
 ---
 
 I realize the irony here. As someone who's spent years evangelizing TDD and helping teams embrace test-driven development, writing an article about reducing tests feels a bit like a fire chief recommending fewer smoke detectors. But here's the thing: after working with countless DevOps teams across enterprise environments, I've learned that more tests don't automatically mean better quality—they often mean the opposite.

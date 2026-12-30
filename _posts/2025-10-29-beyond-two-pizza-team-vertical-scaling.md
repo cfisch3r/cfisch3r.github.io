@@ -7,6 +7,7 @@ ref: verticalscaling
 description: "Applying Spec Driven Development patterns from AI collaboration to solve the challenges of vertical team scaling"
 fb-img: /images/originals/posts/vertical-scaling-team-split-warm.png
 bigimg: /images/originals/posts/vertical-scaling-team-split-warm.png
+lang: en
 ---
 
 A few weeks ago, I sat in a meeting with colleagues from one of our product teams. We were discussing how to support them with an additional feature team to make faster progress on their backlog, and I could feel the reluctance about this proposal. It wasn't about technical challenges or architecture decisions. It was about something more fundamental: control.

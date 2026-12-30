@@ -7,6 +7,7 @@ ref: riskbasedquality
 description: "A Risk Based Appraoch to Quality Storming"
 fb-img: /images/originals/posts/risk-quality-storming-fb.png
 bigimg: /images/originals/posts/developers-in-war-room.png
+lang: en
 ---
 
 Quality Storming is a popular workshop format for brainstorming quality scenarios in software development projects. However, creating relevant quality scenarios from a quality model can pose a significant challenge to participants due to its abstract and generic nature. A risk-based approach offers an alternative, that provides a more concrete view of product quality, sharpening the perception of quality scenarios that are crucial for the product to succeed.
