@@ -21,6 +21,10 @@ bundle exec jekyll serve
 
 The blog is then available at http://localhost:4000. Add `--drafts` to include the posts in `_drafts`.
 
+## New posts
+
+English posts need `lang: en` in their front matter, otherwise they are marked as German. Don't set `locale`: the homepage only lists posts that keep the default.
+
 ## Check a build
 
 ```bash
