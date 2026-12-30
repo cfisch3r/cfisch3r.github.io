@@ -21,14 +21,14 @@ Lange galt die Test Pyramide unumstritten als der Königsweg für eine effizient
 
 Doch in den letzen Jahren kam vermehrt Kritik insbesondere zur Testverteilung auf. Einer der populärsten Verteter dieser neuen Sichtweise ist sicherlich Kent C. Dodds mit seinem Gegenentwurf der Testing Trophy.
 
-{% twitter https://twitter.com/kentcdodds/status/960723172591992832 %}
+{% include tweets/960723172591992832.html %}
 
 Im Gegensatz zur Testpyramide favorisiert Kent die Integrationstests gegenüber den Unit Tests auf der darunterliegenden Ebene. In seinem [Blogartikel](https://kentcdodds.com/blog/write-tests) begründet er diese Entscheidung im Wesentlichen mit zwei Argumenten:
 
 ### Integration Tests haben einen größeren "Konfidenzquotienten" als Unit Tests. 
 Was er damit meint, wird einem am besten bewusst, wenn wir uns diesen Tweet von Randy Olson anschauen.
 
-{% twitter https://twitter.com/randal_olson/status/779671851819819008 %}
+{% include tweets/779671851819819008.html %}
 
 Wenn wir wirklich wissen wollen, ob unser Produkt vom Nutzer wie beabsichtigt verwendet werden kann, müssen wir es beim Testen als Ganzes betrachten. Funktionierende Einzelteile alleine sagen nichts darüber aus, ob unser Produkt letztendlich korrekt arbeitet. Es ist also nicht von der Hand zu weisen, dass Integration Tests mir eine höhere Zuversicht in die Aussagekraft meiner Testresultate geben. Wie sieht es aber mit dem zweiten Argument aus?
 

@@ -21,14 +21,14 @@ Since a long time the Test Pyramid was the common sense approach for an efficien
 
 But in recent years critical voices have been raised, especially in regards to the test distribution across the different scope levels. One of the most popular representatives of these alternatives is the Testing Trophy fron Kent C. Dodds.
 
-{% twitter https://twitter.com/kentcdodds/status/960723172591992832 %}
+{% include tweets/960723172591992832.html %}
 
 In contrast to the Test Pyramid Kent favours Integration Tests over Unit Tests for Javascript Frontend Applications. In his [blog post](https://kentcdodds.com/blog/write-tests) he explains his considerations and brings up the following two arguments.
 
 ### Integration Tests have a higher Confidence Quotient than Unit Tests.
 This aspect is perfectly demonstrated by this tweet frm Randy Olson.
 
-{% twitter https://twitter.com/randal_olson/status/779671851819819008 %}
+{% include tweets/779671851819819008.html %}
 
 If we really want to be confident that our product works as intended from a user perspective it is not sufficient to only test its components. Even if each part is working properly that doesn't mean that when we put all components together the behaviour is still correct. From that angle the confidence quotient of Integration Tests certainly is higher than that of Unit Tests.  But what about the other argument?
 
