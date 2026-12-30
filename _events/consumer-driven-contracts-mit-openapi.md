@@ -4,7 +4,7 @@ category: "Test Driven Delevopment"
 event_type: talk
 event_date: 2020-09-27
 event_name: "JCON"
-fb-img: /images/media/event/cdd_with_openapi.png
+fb-img: /images/media/event/cdc_with_openapi.png
 speakerdeck_id: 33be9f77c8884deda2417594e382cd44
 ---
 

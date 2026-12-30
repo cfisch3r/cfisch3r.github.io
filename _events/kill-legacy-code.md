@@ -5,7 +5,7 @@ category: "TDD"
 event_type: training
 event_date: 2020-02-03
 event_name: "OOP München"
-fb-img: /images/media/posts/training/legacy_code.png
+fb-img: /images/media/training/legacy_code.png
 ---
 
 ![Kill Legacy Code](/images/stage/training/legacy_code.png)
