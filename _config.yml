@@ -25,7 +25,7 @@ description: Productivy Practices for Development Teams
 
 # List of links in the navigation bar
 navbar-links:
-  Home: "index"
+  Home: ""
   About Me: "aboutme"
   Training: "training"
   Events: "events"
