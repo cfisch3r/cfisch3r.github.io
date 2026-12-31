@@ -1,0 +1,113 @@
+<svg class="diagram-wide" viewBox="0 0 750 596" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="552.75" y="24.75" width="180.5" height="546.5" rx="11.25" stroke-dasharray="4 4" style="fill:var(--dg-zone);stroke:var(--dg-zone-line);stroke-width:1.5"/>
+<g transform="translate(85 68)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6" style="stroke:var(--dg-line)"><path d="M 4 0 L 4 504"/></g>
+<g transform="translate(301 68)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-line)"><defs><marker id="feature-workflow-w2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-line);stroke:none"/></marker></defs><path d="M 4 0 L 4 501.0" marker-end="url(#feature-workflow-w2)"/></g>
+<rect x="14.75" y="24.75" width="148.5" height="42.5" rx="7.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="89" y="51.47" font-size="14" font-weight="700" text-anchor="middle" style="fill:var(--dg-ink)">Product engineer</text>
+<rect x="220" y="24" width="170" height="44" rx="8" style="fill:var(--dg-solid)"/>
+<text x="305" y="52.35" font-size="16" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">Main agent</text>
+<text x="643" y="52.1" font-size="16" font-weight="700" text-anchor="middle" style="fill:var(--dg-ink)">Capability</text>
+<g transform="translate(307 172)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-teach-txt)"><defs><marker id="feature-workflow-w3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-teach-txt);stroke:none"/></marker></defs><path d="M 0 4 L 233 4" marker-end="url(#feature-workflow-w3)"/></g>
+<rect x="327" y="146.5" width="22" height="22" rx="11" style="fill:var(--dg-teach-txt)"/>
+<text x="338" y="162.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">2</text>
+<text x="356" y="162.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Loads instructions</text>
+<rect x="568.75" y="152.75" width="150.5" height="46.5" rx="7.25" style="fill:var(--dg-teach-tint);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<text x="644" y="181.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-teach-txt)">before an edit</text>
+<rect x="546.5" y="170.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-teach-txt);stroke-width:3"/>
+<g transform="translate(307 236)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="feature-workflow-w5" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 4 4 L 237 4" marker-start="url(#feature-workflow-w5)"/></g>
+<rect x="327" y="210.5" width="22" height="22" rx="11" style="fill:var(--dg-check-txt)"/>
+<text x="338" y="226.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">3</text>
+<text x="356" y="226.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Blocks violations</text>
+<rect x="568.75" y="216.75" width="150.5" height="46.5" rx="7.25" style="fill:var(--dg-check-tint);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="644" y="236.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-check-txt)">around an edit,</text>
+<text x="644" y="254.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-check-txt)">end of turn</text>
+<rect x="546.5" y="234.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-check-txt);stroke-width:3"/>
+<g transform="translate(307 348)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="feature-workflow-w6" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 233 4" marker-end="url(#feature-workflow-w6)"/></g>
+<rect x="327" y="322.5" width="22" height="22" rx="11" style="fill:var(--dg-judge-txt)"/>
+<text x="338" y="338.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">5</text>
+<text x="356" y="338.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Starts judges</text>
+<rect x="568.75" y="328.75" width="150.5" height="46.5" rx="7.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="644" y="357.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-judge-txt)">on request</text>
+<rect x="546.5" y="346.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-judge-txt);stroke-width:3"/>
+<g transform="translate(307 412)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-report-txt)"><defs><marker id="feature-workflow-w8" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-report-txt);stroke:none"/></marker></defs><path d="M 4 4 L 237 4" marker-start="url(#feature-workflow-w8)"/></g>
+<rect x="327" y="386.5" width="22" height="22" rx="11" style="fill:var(--dg-report-txt)"/>
+<text x="338" y="402.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">6</text>
+<text x="356" y="402.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Reports findings</text>
+<rect x="568.75" y="392.75" width="150.5" height="46.5" rx="7.25" style="fill:var(--dg-report-tint);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<text x="644" y="421.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-report-txt)">findings</text>
+<rect x="546.5" y="410.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-report-txt);stroke-width:3"/>
+<g transform="translate(91 118)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><defs><marker id="feature-workflow-w9" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker></defs><path d="M 0 4 L 208 4" marker-end="url(#feature-workflow-w9)"/></g>
+<rect x="105" y="92.5" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="116" y="108.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">1</text>
+<text x="134" y="108.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Hands over task</text>
+<g transform="translate(91 480)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><defs><marker id="feature-workflow-w10" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker><marker id="feature-workflow-w11" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker></defs><path d="M 4 4 L 208 4" marker-end="url(#feature-workflow-w10)" marker-start="url(#feature-workflow-w11)"/></g>
+<rect x="105" y="436.5" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="116" y="452.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">7</text>
+<text x="134" y="452.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Suggests fixes,</text>
+<text x="134" y="472.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">engineer decides</text>
+<rect x="210.75" y="276.75" width="188.5" height="34.5" rx="17.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<rect x="238.5" y="283" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="249.5" y="298.9" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">4</text>
+<text x="319.5" y="298.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Completes task</text>
+<rect x="210.75" y="512.75" width="188.5" height="34.5" rx="17.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<rect x="244.73" y="519" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="255.73" y="534.9" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">8</text>
+<text x="319.5" y="534.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Fixes findings</text>
+</svg>
+<svg class="diagram-narrow" viewBox="0 0 345 666" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(18 42)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-line)"><defs><marker id="feature-workflow-n1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-line);stroke:none"/></marker></defs><path d="M 4 0 L 4 609.0" marker-end="url(#feature-workflow-n1)"/></g>
+<rect x="8" y="8" width="112" height="34" rx="8" style="fill:var(--dg-solid)"/>
+<text x="64" y="30.79" font-size="15" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">Main agent</text>
+<rect x="55.75" y="122.75" width="278.5" height="158.5" rx="11.25" stroke-dasharray="4 4" style="fill:var(--dg-zone);stroke:var(--dg-zone-line);stroke-width:1.5"/>
+<text x="69" y="141.97" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Capability</text>
+<rect x="55.75" y="344.75" width="278.5" height="158.5" rx="11.25" stroke-dasharray="4 4" style="fill:var(--dg-zone);stroke:var(--dg-zone-line);stroke-width:1.5"/>
+<text x="69" y="363.97" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Capability</text>
+<g transform="translate(23 172)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-teach-txt)"><defs><marker id="feature-workflow-n2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-teach-txt);stroke:none"/></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#feature-workflow-n2)"/></g>
+<rect x="68.75" y="148.75" width="254.5" height="54.5" rx="7.25" style="fill:var(--dg-teach-tint);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<text x="80" y="169.97" font-size="14" font-weight="400" style="fill:var(--dg-teach-txt)">before an edit</text>
+<rect x="80" y="176.5" width="22" height="22" rx="11" style="fill:var(--dg-teach-txt)"/>
+<text x="91" y="192.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">2</text>
+<text x="109" y="192.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Loads instructions</text>
+<rect x="49.5" y="170.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-teach-txt);stroke-width:3"/>
+<g transform="translate(23 238)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="feature-workflow-n4" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 4 4 L 23 4" marker-start="url(#feature-workflow-n4)"/></g>
+<rect x="68.75" y="214.75" width="254.5" height="54.5" rx="7.25" style="fill:var(--dg-check-tint);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="80" y="235.97" font-size="14" font-weight="400" style="fill:var(--dg-check-txt)">around an edit, end of turn</text>
+<rect x="80" y="242.5" width="22" height="22" rx="11" style="fill:var(--dg-check-txt)"/>
+<text x="91" y="258.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">3</text>
+<text x="109" y="258.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Blocks violations</text>
+<rect x="49.5" y="236.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-check-txt);stroke-width:3"/>
+<g transform="translate(23 394)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="feature-workflow-n5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 19 4" marker-end="url(#feature-workflow-n5)"/></g>
+<rect x="68.75" y="370.75" width="254.5" height="54.5" rx="7.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="80" y="391.97" font-size="14" font-weight="400" style="fill:var(--dg-judge-txt)">on request</text>
+<rect x="80" y="398.5" width="22" height="22" rx="11" style="fill:var(--dg-judge-txt)"/>
+<text x="91" y="414.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">5</text>
+<text x="109" y="414.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Starts judges</text>
+<rect x="49.5" y="392.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-judge-txt);stroke-width:3"/>
+<g transform="translate(23 460)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-report-txt)"><defs><marker id="feature-workflow-n7" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-report-txt);stroke:none"/></marker></defs><path d="M 4 4 L 23 4" marker-start="url(#feature-workflow-n7)"/></g>
+<rect x="68.75" y="436.75" width="254.5" height="54.5" rx="7.25" style="fill:var(--dg-report-tint);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<text x="80" y="457.97" font-size="14" font-weight="400" style="fill:var(--dg-report-txt)">findings</text>
+<rect x="80" y="464.5" width="22" height="22" rx="11" style="fill:var(--dg-report-txt)"/>
+<text x="91" y="480.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">6</text>
+<text x="109" y="480.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Reports findings</text>
+<rect x="49.5" y="458.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-report-txt);stroke-width:3"/>
+<g transform="translate(23 78)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><defs><marker id="feature-workflow-n9" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker></defs><path d="M 4 4 L 21 4" marker-start="url(#feature-workflow-n9)"/></g>
+<rect x="46.75" y="54.75" width="287.5" height="54.5" rx="7.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="58" y="75.97" font-size="14" font-weight="400" style="fill:var(--dg-sub)">Product engineer</text>
+<rect x="58" y="82.5" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="69" y="98.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">1</text>
+<text x="87" y="98.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Hands over task</text>
+<g transform="translate(23 542)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><defs><marker id="feature-workflow-n10" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker><marker id="feature-workflow-n11" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker></defs><path d="M 4 4 L 17 4" marker-end="url(#feature-workflow-n10)" marker-start="url(#feature-workflow-n11)"/></g>
+<rect x="46.75" y="518.75" width="287.5" height="54.5" rx="7.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="58" y="539.97" font-size="14" font-weight="400" style="fill:var(--dg-sub)">Product engineer</text>
+<rect x="58" y="546.5" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="69" y="562.4" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">7</text>
+<text x="87" y="562.47" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Suggests fixes, engineer decides</text>
+<rect x="8.75" y="295.75" width="156.5" height="34.5" rx="17.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<rect x="20.5" y="302" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="31.5" y="317.9" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">4</text>
+<text x="101.5" y="317.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Completes task</text>
+<rect x="8.75" y="588.75" width="152.5" height="34.5" rx="17.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<rect x="24.73" y="595" width="22" height="22" rx="11" style="fill:var(--dg-solid)"/>
+<text x="35.73" y="610.9" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">8</text>
+<text x="99.5" y="610.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Fixes findings</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg class="diagram-wide" viewBox="0 0 750 512" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="14.75" y="58.75" width="720.5" height="438.5" rx="11.25" stroke-dasharray="4 4" style="fill:var(--dg-zone);stroke:var(--dg-zone-line);stroke-width:1.5"/>
+<rect x="28.75" y="96.75" width="128.5" height="278.5" rx="9.25" style="fill:var(--dg-teach-tint);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<text x="93" y="126.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-teach-txt)">Teach</text>
+<text x="93" y="40.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">before an edit</text>
+<g transform="translate(89 66)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-teach-txt)"><defs><marker id="capability-anatomy-w1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-teach-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 25" marker-end="url(#capability-anatomy-w1)"/></g>
+<rect x="87.5" y="52.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-teach-txt);stroke-width:3"/>
+<g transform="translate(89 377)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-teach-txt)"><defs><marker id="capability-anatomy-w2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-teach-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 30" marker-end="url(#capability-anatomy-w2)"/></g>
+<text x="102" y="397.9" font-size="13" font-weight="400" style="fill:var(--dg-ink)">is based on</text>
+<rect x="176.75" y="96.75" width="128.5" height="278.5" rx="9.25" style="fill:var(--dg-check-tint);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="241" y="126.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-check-txt)">Check</text>
+<text x="241" y="22.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">around an edit,</text>
+<text x="241" y="41.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">end of turn</text>
+<g transform="translate(237 66)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="capability-anatomy-w3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 25" marker-end="url(#capability-anatomy-w3)"/></g>
+<rect x="235.5" y="52.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-check-txt);stroke-width:3"/>
+<g transform="translate(237 377)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="capability-anatomy-w4" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 30" marker-end="url(#capability-anatomy-w4)"/></g>
+<text x="250" y="397.9" font-size="13" font-weight="400" style="fill:var(--dg-ink)">decidable rules</text>
+<rect x="324.75" y="96.75" width="248.5" height="278.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="449" y="126.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-judge-txt)">Judge</text>
+<text x="449" y="40.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">on request</text>
+<g transform="translate(445 66)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 25" marker-end="url(#capability-anatomy-w5)"/></g>
+<rect x="443.5" y="52.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-judge-txt);stroke-width:3"/>
+<g transform="translate(445 377)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w6" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 30" marker-end="url(#capability-anatomy-w6)"/></g>
+<text x="458" y="397.9" font-size="13" font-weight="400" style="fill:var(--dg-ink)">judges against</text>
+<rect x="592.75" y="96.75" width="128.5" height="278.5" rx="9.25" style="fill:var(--dg-report-tint);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<text x="657" y="126.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-report-txt)">Report</text>
+<text x="657" y="40.97" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">findings</text>
+<g transform="translate(653 66)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-report-txt)"><defs><marker id="capability-anatomy-w8" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-report-txt);stroke:none"/></marker></defs><path d="M 4 4 L 4 29" marker-start="url(#capability-anatomy-w8)"/></g>
+<rect x="651.5" y="52.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-report-txt);stroke-width:3"/>
+<g transform="translate(237 194)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="capability-anatomy-w9" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 29" marker-end="url(#capability-anatomy-w9)"/></g>
+<text x="250" y="215.9" font-size="13" font-weight="400" style="fill:var(--dg-ink)">run</text>
+<g transform="translate(396 194)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w10" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 29" marker-end="url(#capability-anatomy-w10)"/></g>
+<g transform="translate(396 278)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w11" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 29" marker-end="url(#capability-anatomy-w11)"/></g>
+<g transform="translate(494 194)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w12" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 29" marker-end="url(#capability-anatomy-w12)"/></g>
+<g transform="translate(494 278)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w13" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 29" marker-end="url(#capability-anatomy-w13)"/></g>
+<text x="449" y="215.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">start</text>
+<text x="449" y="299.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">run</text>
+<g transform="translate(575 249)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-w14" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 18 4" marker-end="url(#capability-anatomy-w14)"/></g>
+<rect x="40.75" y="144.75" width="104.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<text x="93" y="165.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Checklist</text>
+<text x="93" y="183.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Instructions</text>
+<rect x="188.75" y="144.75" width="104.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="241" y="165.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Hooks</text>
+<text x="240.99" y="183.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Hook</text>
+<rect x="188.75" y="228.75" width="104.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="241" y="249.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Check scripts</text>
+<text x="241" y="267.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Script</text>
+<rect x="384.75" y="144.75" width="128.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="449" y="165.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Start judges</text>
+<text x="449" y="183.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Command</text>
+<rect x="336.75" y="228.75" width="102.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="388" y="249.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Juror A</text>
+<text x="388" y="267.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Agent</text>
+<rect x="458.75" y="228.75" width="102.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="510" y="249.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Juror B</text>
+<text x="510" y="267.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Agent</text>
+<rect x="384.75" y="312.75" width="128.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="449" y="333.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Signals</text>
+<text x="449" y="351.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Script</text>
+<rect x="599.75" y="228.75" width="114.5" height="48.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<text x="657" y="249.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Merge + report</text>
+<text x="656.99" y="267.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Command</text>
+<rect x="28" y="412" width="694" height="48" rx="8" style="fill:var(--dg-solid)"/>
+<text x="375" y="442.99" font-size="18" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">Definition of Good</text>
+<text x="30" y="482.97" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Capability</text>
+</svg>
+<svg class="diagram-narrow" viewBox="0 0 345 772" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="14.75" y="10.75" width="316.5" height="748.5" rx="11.25" stroke-dasharray="4 4" style="fill:var(--dg-zone);stroke:var(--dg-zone-line);stroke-width:1.5"/>
+<g transform="translate(310 62)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><defs><marker id="capability-anatomy-n1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-solid);stroke:none"/></marker></defs><path d="M 4 0 L 4 601" marker-end="url(#capability-anatomy-n1)"/></g>
+<g transform="translate(298 58)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><path d="M 0 4 L 16 4"/></g>
+<rect x="34.75" y="26.75" width="262.5" height="70.5" rx="9.25" style="fill:var(--dg-teach-tint);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<g transform="translate(20 58)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-teach-txt)"><defs><marker id="capability-anatomy-n3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-teach-txt);stroke:none"/></marker></defs><path d="M 0 4 L 11.0 4" marker-end="url(#capability-anatomy-n3)"/></g>
+<rect x="8.5" y="56.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-teach-txt);stroke-width:3"/>
+<text x="46" y="50.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">before an edit</text>
+<text x="46" y="79.52" font-size="22" font-weight="700" style="fill:var(--dg-teach-txt)">Teach</text>
+<g transform="translate(298 171)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><path d="M 0 4 L 16 4"/></g>
+<rect x="34.75" y="110.75" width="262.5" height="128.5" rx="9.25" style="fill:var(--dg-check-tint);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<g transform="translate(20 142)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="capability-anatomy-n5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 0 4 L 11.0 4" marker-end="url(#capability-anatomy-n5)"/></g>
+<rect x="8.5" y="140.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-check-txt);stroke-width:3"/>
+<text x="46" y="134.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">around an edit, end of turn</text>
+<text x="46" y="163.52" font-size="22" font-weight="700" style="fill:var(--dg-check-txt)">Check</text>
+<g transform="translate(298 388)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-solid)"><path d="M 0 4 L 16 4"/></g>
+<rect x="34.75" y="252.75" width="262.5" height="278.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<g transform="translate(20 284)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n7" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 11.0 4" marker-end="url(#capability-anatomy-n7)"/></g>
+<rect x="8.5" y="282.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-judge-txt);stroke-width:3"/>
+<text x="46" y="276.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">on request</text>
+<text x="46" y="305.52" font-size="22" font-weight="700" style="fill:var(--dg-judge-txt)">Judge</text>
+<rect x="34.75" y="572.75" width="262.5" height="70.5" rx="9.25" style="fill:var(--dg-report-tint);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<g transform="translate(20 604)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-report-txt)"><defs><marker id="capability-anatomy-n9" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-report-txt);stroke:none"/></marker></defs><path d="M 3.0 4 L 14 4" marker-start="url(#capability-anatomy-n9)"/></g>
+<rect x="8.5" y="602.5" width="11" height="11" rx="1.5" style="fill:var(--dg-page);stroke:var(--dg-report-txt);stroke-width:3"/>
+<text x="46" y="596.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">findings</text>
+<text x="46" y="625.52" font-size="22" font-weight="700" style="fill:var(--dg-report-txt)">Report</text>
+<rect x="170.75" y="39.75" width="114.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-teach-tb);stroke-width:1.5"/>
+<text x="228" y="58.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Checklist</text>
+<text x="228" y="76.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Instructions</text>
+<g transform="translate(126 201)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-check-txt)"><defs><marker id="capability-anatomy-n10" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-check-txt);stroke:none"/></marker></defs><path d="M 0 4 L 47 4" marker-end="url(#capability-anatomy-n10)"/></g>
+<text x="151" y="195.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">run</text>
+<rect x="46.75" y="182.75" width="78.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="86" y="201.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Hooks</text>
+<text x="85.99" y="219.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Hook</text>
+<rect x="178.75" y="182.75" width="106.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-check-tb);stroke-width:1.5"/>
+<text x="232" y="201.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Check scripts</text>
+<text x="232" y="219.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Script</text>
+<g transform="translate(98 369)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n11" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 24" marker-end="url(#capability-anatomy-n11)"/></g>
+<g transform="translate(98 445)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n12" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 24" marker-end="url(#capability-anatomy-n12)"/></g>
+<g transform="translate(226 369)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n13" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 24" marker-end="url(#capability-anatomy-n13)"/></g>
+<g transform="translate(226 445)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n14" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 24" marker-end="url(#capability-anatomy-n14)"/></g>
+<text x="166" y="387.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">start</text>
+<text x="166" y="463.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">run</text>
+<rect x="46.75" y="322.75" width="238.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="166" y="341.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Start judges</text>
+<text x="166" y="359.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Command</text>
+<rect x="46.75" y="398.75" width="110.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="102" y="417.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Juror A</text>
+<text x="102" y="435.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Agent</text>
+<rect x="174.75" y="398.75" width="110.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="230" y="417.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Juror B</text>
+<text x="230" y="435.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Agent</text>
+<rect x="46.75" y="474.75" width="238.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="166" y="493.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Signals</text>
+<text x="166" y="511.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Script</text>
+<g transform="translate(224 533)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="capability-anatomy-n15" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 34" marker-end="url(#capability-anatomy-n15)"/></g>
+<text x="171.91" y="555.9" font-size="13" font-weight="400" style="fill:var(--dg-ink)">findings</text>
+<rect x="170.75" y="585.75" width="114.5" height="44.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-report-tb);stroke-width:1.5"/>
+<text x="228" y="604.22" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">Merge + report</text>
+<text x="227.99" y="622.15" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">Command</text>
+<rect x="34" y="668" width="288" height="54" rx="8" style="fill:var(--dg-solid)"/>
+<text x="178" y="701.99" font-size="18" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">Definition of Good</text>
+<text x="36" y="745.97" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Capability</text>
+</svg>

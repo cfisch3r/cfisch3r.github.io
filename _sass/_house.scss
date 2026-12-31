@@ -1,0 +1,62 @@
+// Header with the finished house: title on the left, house on the right.
+.intro-header.big-img.header-house {
+  background-color: #e4d4f2;
+  background-repeat: no-repeat;
+  background-position: calc(50% + 21px) bottom;
+  background-size: auto 342px;
+
+  .post-heading {
+    padding: 52px 0 335px;
+    color: #2b3238;
+    text-shadow: none;
+  }
+
+  .post-heading h1 { font-size: 31px; }
+  .post-heading .post-subheading { font-size: 21px; line-height: 1.35; }
+  .post-heading .post-meta { color: #4d5660; }
+}
+
+@media (max-width: 365px) {
+  .intro-header.big-img.header-house {
+    height: 290px;
+    background-position: calc(50% + 17px) bottom;
+    background-size: auto 280px;
+  }
+}
+
+@media (min-width: 768px) {
+  .intro-header.big-img.header-house {
+    background-position: calc(50% + 196px) bottom;
+    background-size: auto 409px;
+
+    .post-heading {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 335px;
+      min-height: 430px;
+      padding: 40px 0;
+    }
+
+    .post-heading h1 { font-size: 42px; }
+    .post-heading .post-subheading { font-size: 22px; }
+  }
+}
+
+@media (min-width: 992px) {
+  .intro-header.big-img.header-house {
+    background-position: calc(50% + 283px) bottom;
+    background-size: auto 497px;
+
+    .post-heading { min-height: 510px; }
+  }
+}
+
+@media (min-width: 1200px) {
+  .intro-header.big-img.header-house {
+    background-position: calc(50% + 293px) bottom;
+    background-size: auto 610px;
+
+    .post-heading { min-height: 610px; }
+  }
+}

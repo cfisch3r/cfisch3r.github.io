@@ -1,0 +1,32 @@
+<svg class="diagram-wide" viewBox="0 0 750 150" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<text x="30" y="18.97" font-size="14" font-weight="400" style="fill:var(--dg-sub)">Findings by severity</text>
+<text x="30" y="53.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">High</text>
+<rect x="120" y="38" width="47" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="120" y="38" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="177" y="52.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">almost 70</text>
+<text x="30" y="89.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">Medium</text>
+<rect x="120" y="74" width="291.2" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="120" y="74" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="421" y="88.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">about 400</text>
+<text x="30" y="125.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">Low</text>
+<rect x="120" y="110" width="480" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="120" y="110" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="610" y="124.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">about 700</text>
+<g transform="translate(116 32)" fill="none" stroke-width="1" stroke-linecap="round" style="stroke:var(--dg-line)"><path d="M 4 0 L 4 108"/></g>
+</svg>
+<svg class="diagram-narrow" viewBox="0 0 345 150" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<text x="12" y="18.97" font-size="14" font-weight="400" style="fill:var(--dg-sub)">Findings by severity</text>
+<text x="12" y="53.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">High</text>
+<rect x="82" y="38" width="16.5" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="82" y="38" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="108" y="52.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">almost 70</text>
+<text x="12" y="89.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">Medium</text>
+<rect x="82" y="74" width="101.9" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="82" y="74" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="194" y="88.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">about 400</text>
+<text x="12" y="125.53" font-size="15" font-weight="600" style="fill:var(--dg-ink)">Low</text>
+<rect x="82" y="110" width="168" height="20" rx="4" style="fill:var(--dg-judge-txt)"/>
+<rect x="82" y="110" width="5" height="20" rx="0" style="fill:var(--dg-judge-txt)"/>
+<text x="260" y="124.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">about 700</text>
+<g transform="translate(78 32)" fill="none" stroke-width="1" stroke-linecap="round" style="stroke:var(--dg-line)"><path d="M 4 0 L 4 108"/></g>
+</svg>

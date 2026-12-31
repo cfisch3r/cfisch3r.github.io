@@ -1,0 +1,66 @@
+<svg class="diagram-wide" viewBox="0 0 750 308" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="30.75" y="10.75" width="688.5" height="36.5" rx="18.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="375" y="34.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">One change to the docs</text>
+<g transform="translate(133 49)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-w1" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 26" marker-end="url(#jury-w1)"/></g>
+<rect x="30.75" y="80.75" width="212.5" height="216.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="137" y="110.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-judge-txt)">Consistency</text>
+<text x="137" y="133.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">Do the docs still match the code?</text>
+<rect x="60.75" y="148.75" width="152.5" height="40.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="137" y="174.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the docs</text>
+<text x="137" y="210.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">compared with</text>
+<rect x="60.75" y="222.75" width="152.5" height="40.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="137" y="248.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the shipped code</text>
+<g transform="translate(371 49)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-w2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 26" marker-end="url(#jury-w2)"/></g>
+<rect x="268.75" y="80.75" width="212.5" height="216.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="375" y="110.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-judge-txt)">Completeness</text>
+<text x="375" y="133.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">Did the edit lose anything?</text>
+<rect x="298.75" y="148.75" width="152.5" height="40.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="375" y="174.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the old version</text>
+<text x="375" y="210.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">compared with</text>
+<rect x="298.75" y="222.75" width="152.5" height="40.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="375" y="248.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the new version</text>
+<g transform="translate(609 49)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-w3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 0 L 4 26" marker-end="url(#jury-w3)"/></g>
+<rect x="506.75" y="80.75" width="212.5" height="216.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="613" y="110.88" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--dg-judge-txt)">Quality</text>
+<text x="613" y="133.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-ink)">Does it meet the standard?</text>
+<rect x="536.75" y="148.75" width="152.5" height="40.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="613" y="174.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the document</text>
+<text x="613" y="210.9" font-size="13" font-weight="400" text-anchor="middle" style="fill:var(--dg-sub)">compared with</text>
+<rect x="536" y="222" width="154" height="46" rx="7" style="fill:var(--dg-solid)"/>
+<text x="613" y="241.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-on-solid)">Definition</text>
+<text x="613" y="259.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-on-solid)">of Good</text>
+</svg>
+<svg class="diagram-narrow" viewBox="0 0 345 450" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(18 44)" fill="none" stroke-width="1.5" stroke-linecap="round" style="stroke:var(--dg-line)"><path d="M 4 0 L 4 336"/></g>
+<rect x="8.75" y="8.75" width="188.5" height="34.5" rx="17.25" style="fill:var(--dg-pill);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="103" y="31.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">One change to the docs</text>
+<g transform="translate(23 116)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n2" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 18 4" marker-end="url(#jury-n2)"/></g>
+<rect x="46.75" y="62.75" width="285.5" height="116.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="58" y="88.74" font-size="18" font-weight="700" style="fill:var(--dg-judge-txt)">Consistency</text>
+<text x="58" y="110.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">Do the docs still match the code?</text>
+<rect x="56.75" y="124.75" width="116.5" height="42.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="115" y="151.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the docs</text>
+<g transform="translate(176 142)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n3" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker><marker id="jury-n4" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 4 L 23 4" marker-end="url(#jury-n3)" marker-start="url(#jury-n4)"/></g>
+<rect x="205.75" y="124.75" width="116.5" height="42.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="264" y="142.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the shipped</text>
+<text x="264" y="160.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">code</text>
+<g transform="translate(23 246)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n5" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 18 4" marker-end="url(#jury-n5)"/></g>
+<rect x="46.75" y="192.75" width="285.5" height="116.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="58" y="218.74" font-size="18" font-weight="700" style="fill:var(--dg-judge-txt)">Completeness</text>
+<text x="58" y="240.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">Did the edit lose anything?</text>
+<rect x="56.75" y="254.75" width="116.5" height="42.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="115" y="281.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the old version</text>
+<g transform="translate(176 272)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n6" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker><marker id="jury-n7" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 4 L 23 4" marker-end="url(#jury-n6)" marker-start="url(#jury-n7)"/></g>
+<rect x="205.75" y="254.75" width="116.5" height="42.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="264" y="281.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the new version</text>
+<g transform="translate(23 376)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n8" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 0 4 L 18 4" marker-end="url(#jury-n8)"/></g>
+<rect x="46.75" y="322.75" width="285.5" height="116.5" rx="9.25" style="fill:var(--dg-judge-tint);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="58" y="348.74" font-size="18" font-weight="700" style="fill:var(--dg-judge-txt)">Quality</text>
+<text x="58" y="370.97" font-size="14" font-weight="400" style="fill:var(--dg-ink)">Does it meet the standard?</text>
+<rect x="56.75" y="384.75" width="116.5" height="42.5" rx="6.25" style="fill:var(--dg-page);stroke:var(--dg-judge-tb);stroke-width:1.5"/>
+<text x="115" y="411.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-ink)">the document</text>
+<g transform="translate(176 402)" fill="none" stroke-width="2" stroke-linecap="round" style="stroke:var(--dg-judge-txt)"><defs><marker id="jury-n9" orient="auto" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker><marker id="jury-n10" orient="auto-start-reverse" markerWidth="5" markerHeight="5" refX="2" refY="2" overflow="visible"><path d="M0 0L4 2L0 4Z" style="fill:var(--dg-judge-txt);stroke:none"/></marker></defs><path d="M 4 4 L 23 4" marker-end="url(#jury-n9)" marker-start="url(#jury-n10)"/></g>
+<rect x="205" y="384" width="118" height="44" rx="7" style="fill:var(--dg-solid)"/>
+<text x="264" y="402.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-on-solid)">Definition</text>
+<text x="264" y="420.47" font-size="14" font-weight="600" text-anchor="middle" style="fill:var(--dg-on-solid)">of Good</text>
+</svg>

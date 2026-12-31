@@ -1,0 +1,59 @@
+// Light boxes in posts: a quieter alternative to .admonition
+.callout {
+  margin: 30px 0;
+  padding: 18px 22px;
+  color: #404040;
+  font-size: 16px;
+  font-style: normal;
+  background-color: #f6f8f9;
+  border: 0;
+  border-left: 3px solid #b9c2c5;
+  border-radius: 4px;
+}
+
+.callout p,
+.callout ul,
+.callout ol,
+.callout pre {
+  margin: 0 0 14px;
+  font-size: inherit;
+  line-height: 1.6;
+}
+
+.callout > :last-child {
+  margin-bottom: 0;
+}
+
+.callout pre {
+  overflow-x: auto;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.callout pre code {
+  white-space: pre;
+}
+
+.callout .callout-title {
+  margin-bottom: 8px;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+}
+
+.callout .callout-heading {
+  margin: 14px 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.callout .callout-heading code {
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+  background: none;
+}
+
+.callout-info {
+  background-color: #ebf7fd;
+  border-left-color: #1b9ad6;
+}

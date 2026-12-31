@@ -58,6 +58,12 @@
 
   {% if page.fb-img %}
   <meta property="og:image" content="{{ site.url }}{{ page.fb-img }}" />
+  {% if page.fb-img-alt %}
+  <meta property="og:image:alt" content="{{ page.fb-img-alt | escape }}" />
+  {% endif %}
+  {% if page.twitter-card %}
+  <meta name="twitter:card" content="{{ page.twitter-card }}" />
+  {% endif %}
   {% else %}
   <meta property="og:image" content="" />
   {% endif %}

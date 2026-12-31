@@ -1,0 +1,106 @@
+// Diagrams in posts, see _includes/diagram.html
+.diagram {
+  --dg-line: #8c979b;
+  --dg-prevent-fill: #f08c1a;
+  --dg-correct-fill: #1b9ad6;
+  --dg-gate-fill: #35b35f;
+  --dg-pill: #ffffff;
+  --dg-pill-line: #b9c2c5;
+  --dg-ink: #333b40;
+  --dg-page: #ffffff;
+  --dg-prevent-tint: #fff5e8;
+  --dg-prevent-tb: #f3c08a;
+  --dg-sub: #5a656b;
+  --dg-prevent-txt: #a84a06;
+  --dg-cell-line: #c9d3d7;
+  --dg-correct-tint: #ebf7fd;
+  --dg-correct-tb: #9bd3ef;
+  --dg-correct-txt: #0367a0;
+  --dg-gate-tint: #edf9f0;
+  --dg-gate-tb: #a3dcb4;
+  --dg-gate-txt: #157a3a;
+  --dg-zone: #fafbfc;
+  --dg-zone-line: #aab5bb;
+  --dg-solid: #333b40;
+  --dg-on-solid: #ffffff;
+  --dg-teach-txt: #6d28d9;
+  --dg-teach-tint: #f5f0ff;
+  --dg-teach-tb: #cdb8f5;
+  --dg-check-txt: #0f766e;
+  --dg-check-tint: #e8f7f5;
+  --dg-check-tb: #97d5cc;
+  --dg-judge-txt: #be185d;
+  --dg-judge-tint: #fdeff5;
+  --dg-judge-tb: #f0aecb;
+  --dg-report-txt: #475569;
+  --dg-report-tint: #f1f4f7;
+  --dg-report-tb: #c3ccd6;
+  margin: 30px 0;
+  font-family: 'Open Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+// Dark colours, ready for a dark mode: set data-theme="dark" on <html>
+[data-theme="dark"] .diagram {
+  --dg-line: #8b949e;
+  --dg-prevent-fill: #ffb454;
+  --dg-correct-fill: #4cc9f0;
+  --dg-gate-fill: #7ee787;
+  --dg-pill: #262b32;
+  --dg-pill-line: #59636e;
+  --dg-ink: #f0f3f6;
+  --dg-page: #1b1f24;
+  --dg-prevent-tint: #332a1e;
+  --dg-prevent-tb: #8a6532;
+  --dg-sub: #c3cad1;
+  --dg-prevent-txt: #ffb454;
+  --dg-cell-line: #56606b;
+  --dg-correct-tint: #1c303a;
+  --dg-correct-tb: #2f7690;
+  --dg-correct-txt: #4cc9f0;
+  --dg-gate-tint: #20342a;
+  --dg-gate-tb: #478551;
+  --dg-gate-txt: #7ee787;
+  --dg-zone: #20252b;
+  --dg-zone-line: #6b757f;
+  --dg-solid: #e6ebef;
+  --dg-on-solid: #14181c;
+  --dg-teach-txt: #c4a7ff;
+  --dg-teach-tint: #2b2440;
+  --dg-teach-tb: #6d56a8;
+  --dg-check-txt: #5fe0cf;
+  --dg-check-tint: #18332f;
+  --dg-check-tb: #35786e;
+  --dg-judge-txt: #ff8fbd;
+  --dg-judge-tint: #3a2230;
+  --dg-judge-tb: #934b6c;
+  --dg-report-txt: #c3ccd6;
+  --dg-report-tint: #2a3038;
+  --dg-report-tb: #59636e;
+}
+
+.diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.diagram-wide {
+  max-width: 750px;
+}
+
+.diagram-narrow {
+  max-width: 420px;
+}
+
+@media (min-width: 768px) {
+  .diagram .diagram-narrow {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .diagram .diagram-wide {
+    display: none;
+  }
+}
