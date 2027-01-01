@@ -30,7 +30,7 @@ I wanted to find out why this happens and how to stop it. You may know the build
 >
 > This post is a snapshot of work in progress. The field is young and I'm still learning, so I'm sharing the pattern before it's finished. I'll keep refining it as I learn, from my own work and from your feedback. If you've tried something similar, found a pattern of your own, or see where this one breaks, write to me at [feedback@agiledojo.de](mailto:feedback@agiledojo.de).
 >
-> *Last updated: 31 December 2026*
+> *Last updated: 1 January 2027*
 {: .callout .callout-info}
 
 {::options toc_levels="2" /}
