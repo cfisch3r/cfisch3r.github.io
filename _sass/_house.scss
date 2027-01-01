@@ -1,12 +1,13 @@
-// Header with the finished house: title on the left, house on the right.
+// Header with the painted house: title on the left, house on the right.
+// The picture fades out at its edges into the background colour.
 .intro-header.big-img.header-house {
-  background-color: #e4d4f2;
+  background-color: #ddc5ec;
   background-repeat: no-repeat;
-  background-position: calc(50% + 21px) bottom;
-  background-size: auto 342px;
+  background-position: calc(50% - 32px) bottom;
+  background-size: auto 327px;
 
   .post-heading {
-    padding: 52px 0 335px;
+    padding: 52px 0 325px;
     color: #2b3238;
     text-shadow: none;
   }
@@ -19,22 +20,22 @@
 @media (max-width: 365px) {
   .intro-header.big-img.header-house {
     height: 290px;
-    background-position: calc(50% + 17px) bottom;
-    background-size: auto 280px;
+    background-position: calc(50% - 25px) bottom;
+    background-size: auto 250px;
   }
 }
 
 @media (min-width: 768px) {
   .intro-header.big-img.header-house {
-    background-position: calc(50% + 196px) bottom;
-    background-size: auto 409px;
+    background-position: calc(50% + 163px) bottom;
+    background-size: auto 352px;
 
     .post-heading {
       display: flex;
       flex-direction: column;
       justify-content: center;
       max-width: 335px;
-      min-height: 430px;
+      min-height: 400px;
       padding: 40px 0;
     }
 
@@ -45,18 +46,18 @@
 
 @media (min-width: 992px) {
   .intro-header.big-img.header-house {
-    background-position: calc(50% + 283px) bottom;
-    background-size: auto 497px;
+    background-position: calc(50% + 213px) bottom;
+    background-size: auto 450px;
 
-    .post-heading { min-height: 510px; }
+    .post-heading { min-height: 470px; }
   }
 }
 
 @media (min-width: 1200px) {
   .intro-header.big-img.header-house {
-    background-position: calc(50% + 293px) bottom;
-    background-size: auto 610px;
+    background-position: calc(50% + 199px) bottom;
+    background-size: auto 540px;
 
-    .post-heading { min-height: 610px; }
+    .post-heading { min-height: 550px; }
   }
 }

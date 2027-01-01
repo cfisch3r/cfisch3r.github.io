@@ -63,9 +63,9 @@ An illustrative example: three sessions, three good practices
 
 Imagine a web app for teams. You ask the agent for three features, each in its own session: signing up, changing your email address in the preferences, and inviting colleagues. Your specification says exactly what a valid email address is. It doesn't say where that check belongs in the code. So every session follows a good practice of its own:
 
-{% include diagram.html name="email-sessions" alt="Three snapshots of the code base. Session 1, sign-up, checks input as early as possible and puts the email check into the sign-up form. Session 2, preferences, puts business rules into the domain layer and adds the same check to the User entity. Session 3, invitations, reuses what already exists, so the invitation page now depends on the sign-up form." %}
+{% include diagram.html name="email-sessions" alt="Three snapshots of the code base. Session 1, sign-up, checks input as early as possible and puts the email check into the sign-up form. Session 2, preferences, puts business rules into the domain layer and adds an Email type with the same check, which the User entity uses. Session 3, invitations, reuses what already exists, but it takes the check from the sign-up form, so the invitation page now depends on that form." %}
 
-Each decision is reasonable, and every test is green. But together they make a design nobody would choose. If the rule changes, someone has to find both copies. And whoever changes the sign-up form can now break the invitations.
+Each decision is reasonable, and every test is green. Session 2 even found a good home for the rule, the `Email` type, but session 3 didn't know that and picked the other copy. Together, they make a design nobody would choose. If the rule changes, someone has to find both copies. And whoever changes the sign-up form can now break the invitations.
 
 A better specification wouldn't have prevented this, because the behaviour was specified correctly. What was missing was a design principle that says where such a rule lives.
 
@@ -140,6 +140,8 @@ Here's what one rule looks like, using the email check from above:
 > }
 > ```
 {: .callout .callout-example}
+
+Such a type also settles the argument between the first two sessions of the example: the form can check early by creating an `Email`, while the rule itself lives in the domain.
 
 ## Teach: instructions that arrive just in time
 
@@ -238,13 +240,13 @@ So the third layer hands this job to a separate agent, the **judge**, whose only
 > What a judge reports (illustrative example)
 > {: .callout-title}
 >
-> **Medium, introduced:** `invite-form.ts:42`
+> **Medium, introduced:** `invitation-page.ts:42`
 >
 > **Rule:** `self-validating-types`
 >
-> **Finding:** The invite form checks email addresses with its own regex, although an `Email` type exists.
+> **Finding:** The invitation page imports its email check from the sign-up form, although an `Email` type exists.
 >
-> **Suggested fix:** Accept `Email` instead of a string and remove the check.
+> **Suggested fix:** Accept `Email` instead of a string and remove the import.
 {: .callout .callout-example}
 
 ### Five design rules make a judge useful
@@ -266,7 +268,14 @@ The most useful ones are **signals**: scripts that print numbers and never block
 > What a signal reports (illustrative example)
 > {: .callout-title}
 >
-> `invite-form.ts`: 240 lines, complexity 38, changed 16 times in 12 months. Longest function: `validateInvitation`, 72 lines.
+> ```text
+> #  file                lines  complexity  changes*  longest function
+> 1  invitation-page.ts    240          38        16  validateInvitation (72)
+> 2  team-settings.ts      310          41         9  saveSettings (58)
+> 3  user.ts               120          12        14  changeEmail (21)
+>
+> * in the last 12 months
+> ```
 {: .callout .callout-example}
 
 Why isn't this a check? A check needs a rule with a clear yes or no. `ui-no-adapters` has one: either the import is there, or it isn't. "72 lines" has none: a long function can be fine if it does one thing, and a short one can still do too much. Any limit I pick would block good code in one place and miss bad code in another. It would also invite the agent to game it, Goodhart again: split the function in two, and the number is fine while the design is no better.
@@ -310,8 +319,8 @@ The judges find a lot, including small things and old debt, and not all of it ma
 >
 > **Agent:** The judges found two things.
 >
-> 1. *The invite form checks email addresses with its own regex, although an `Email` type exists* (clean code, Medium). This comes from my change, and the form is part of our task. I suggest fixing it now.
-> 2. *The preferences page decides on its own whether a billing contact is valid* (architecture, Medium). This was there before, and the backlog item "Move settings rules into the domain" covers it. I suggest leaving it for later.
+> 1. *The invitation page imports its email check from the sign-up form, although an `Email` type exists* (clean code, Medium). This comes from my change, and the page is part of our task. I suggest fixing it now.
+> 2. *The preferences page decides on its own whether a time zone is valid* (architecture, Medium). This was there before, and the backlog item "Move settings rules into the domain" covers it. I suggest leaving it for later.
 >
 > Shall I fix the first one?
 >
@@ -378,7 +387,7 @@ Much of the advice I read on agentic engineering asks which skill solves problem
 
 ## A code base someone designed
 
-Back to the email example from the beginning: with the capability in place, the writing checklist from the teach layer would send the agent to the existing `Email` type before it writes another check, and the judge would be there for the times the checklist fails. The code base would be one someone designed, and the agent would be held to that design. When I look at the code and the docs of `estimate` today, they read the way I would have written them myself.
+Back to the email example from the beginning. With the capability in place, the second session would also replace the check in the sign-up form with the new `Email` type. The third session would find that type and use it, instead of depending on the sign-up form. And the judge would be there for the times the checklist fails. The code base would be one someone designed, and the agent would be held to that design. When I look at the code and the docs of `estimate` today, they read the way I would have written them myself.
 
 ## Open questions, and your turn
 
@@ -408,5 +417,5 @@ Those are for the next posts. If you want to try the pattern, start with the dis
 > How this post was made
 > {: .callout-title}
 >
-> The pattern, the experience and the opinions are mine. I worked on the text section by section with Claude Code, which also drew the diagrams and modelled the house in the header picture. I checked everything and take responsibility for it.
+> The pattern, the experience and the opinions are mine. I worked on the text section by section with Claude Code, which also drew the diagrams. The header picture was made with ChatGPT. I checked everything and take responsibility for it.
 {: .callout .callout-info}
