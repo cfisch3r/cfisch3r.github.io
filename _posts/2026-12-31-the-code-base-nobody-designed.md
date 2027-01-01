@@ -52,25 +52,26 @@ It was a comfort to find out that I wasn't the only one. Kent Beck, whose XP pra
 So why does it happen? Here is my hypothesis. In my prompts I specify the behaviour, the technical constraints and the solution design of the feature at hand. What no prompt carries is the engineering knowledge that applies to every feature, whatever the product does: the principles and practices that make a solution good, in disciplines such as architecture, clean code or documentation. So the agent fills the gap with plausible defaults, and two things go wrong with them:
 
 - **They aren't tuned for good design.** Dex Horthy, the author of *12-Factor Agents*, [explains why](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md): coding models are trained with rewards, and the reward is whether the tests pass. *"If the tests pass, we win, but there is no penalty for eroding codebase maintainability."* Good design has no fast test, so it hardly shapes how the models write code.
-- **They aren't consistent.** Each session picks slightly different defaults, because language models are nondeterministic, and each session sees only part of the code base. Development is iterative, so every session builds on what the previous ones left behind, and the inconsistencies pile up.
+- **They aren't consistent.** Each session picks slightly different defaults, because language models are nondeterministic, and each session sees only part of the code base. Even when every default is a good practice, nobody has decided which one applies. Development is iterative, so every session builds on what the previous ones left behind, and the inconsistencies pile up.
 
 The defaults add up to an accidental design, grown one session at a time, just like the legacy systems I knew. Its quality is accidental too: whether the system is maintainable, fast or accessible depends on each session's defaults. The old name for this is software entropy: each inconsistent default adds disorder, and the disorder shows up as complexity the problem doesn't need. Back in the 1970s, Manny Lehman observed that a system that keeps changing gets more complex unless someone does the work to keep it simple.
 
-> An illustrative example: three email checks
-> {: .callout-title}
->
-> Imagine a web app for teams. Over a few weeks, you ask the agent for three features, each in its own session: signing up, inviting colleagues, and changing your email address in the profile. Your specification is precise about what counts as a valid email address, and all three sessions implement exactly that rule. Every test is green.
->
-> But each session puts the rule somewhere else, because each one looks only at the code it's working on. One writes it into the sign-up form, one into the server code that receives invitations, and one creates a helper function `isValidEmail` in a folder for shared utilities. Nothing in the prompts said where such a rule belongs, and nothing was wrong with the behaviour.
->
-> Then the rule changes: you want to accept addresses with international domain names. The agent finds the helper function and updates it. The other two places keep the old rule. Now a colleague can change their profile to an address that the sign-up form and the invitation still reject.
->
-> Another risk is hiding here. In a fourth session you ask for a billing contact on the user preferences screen, which needs an email address too. The agent searches the code, finds the check in the invitation code and imports it from there. Now the preferences module depends on the invitation module, although the two have nothing to do with each other. That's one more step towards a big ball of mud, where at some point even the agent can no longer see all the consequences of the next change.
->
-> A better specification wouldn't have prevented either problem, because the behaviour was specified correctly. What was missing was a design principle that says where such a rule lives.
->
-> And that was one rule. Multiply it by every session, and you get a code base nobody designed.
-{: .callout .callout-example}
+<div class="callout callout-example" markdown="1">
+
+An illustrative example: three sessions, three good practices
+{: .callout-title}
+
+Imagine a web app for teams. You ask the agent for three features, each in its own session: signing up, changing your email address in the preferences, and inviting colleagues. Your specification says exactly what a valid email address is. It doesn't say where that check belongs in the code. So every session follows a good practice of its own:
+
+{% include diagram.html name="email-sessions" alt="Three snapshots of the code base. Session 1, sign-up, checks input as early as possible and puts the email check into the sign-up form. Session 2, preferences, puts business rules into the domain layer and adds the same check to the User entity. Session 3, invitations, reuses what already exists, so the invitation page now depends on the sign-up form." %}
+
+Each decision is reasonable, and every test is green. But together they make a design nobody would choose. If the rule changes, someone has to find both copies. And whoever changes the sign-up form can now break the invitations.
+
+A better specification wouldn't have prevented this, because the behaviour was specified correctly. What was missing was a design principle that says where such a rule lives.
+
+And that was one rule. Multiply it by every session, and you get a code base nobody designed.
+
+</div>
 
 ## A harness works against entropy
 
@@ -177,7 +178,7 @@ Go through the checklist while you write, not as a pass afterwards.   ③
 
 ① **The trigger.** It tells the agent when to load the skill.
 
-② **The reference to the Definition of Good.** The checklist only names rules. To apply a rule well, the agent needs what is behind the name: the rule itself, its why and its examples. That's what lets it handle a case the checklist doesn't spell out. The skill points to that file instead of copying it, and the later layers read the same file. I had copies at first, and they soon disagreed, just like the three email checks.
+② **The reference to the Definition of Good.** The checklist only names rules. To apply a rule well, the agent needs what is behind the name: the rule itself, its why and its examples. That's what lets it handle a case the checklist doesn't spell out. The skill points to that file instead of copying it, and the later layers read the same file. I had copies at first, and they soon disagreed, as the two email checks will, sooner or later.
 
 ③ **The checklist.** It ties each rule to a moment of decision while writing: before adding a field, before writing a comment. At that moment, the rule can still prevent a violation instead of finding it afterwards.
 
@@ -224,7 +225,7 @@ The hooks run at three points. The more of the code a check needs to see, the la
 Checks are reliable, but they have two limits:
 
 - **They can be gamed.** Goodhart's law says that when a measure becomes a target, it stops being a good measure. My agent exposed internal methods so that a module was easier to test, and it wrote tests that mirror the code instead of expressing the rules behind it, which led to a great number of tests. Every check stayed green, while the module lost its boundary and the tests pinned down the implementation.
-- **Some rules need judgment.** A script can only see the structure of the code. An import checker can tell you that the UI imports something it shouldn't. It can't tell you whether a rule sits in the right layer, or whether the three email checks from the example mean the same thing. Answering that requires understanding what the code means, and a better tool won't change that.
+- **Some rules need judgment.** A script can only see the structure of the code. An import checker can tell you that the UI imports something it shouldn't. It can't tell you whether a rule sits in the right layer, or whether the two email checks from the example mean the same thing. Answering that requires understanding what the code means, and a better tool won't change that.
 
 The usual antidote to gaming is to pair a measure with a second one that catches what gaming the first one breaks, as Andy Grove recommended for management indicators in *High Output Management*. Mutation testing, which changes the code on purpose and checks that a test fails, is such a pair for coverage, and a hook before an edit stops the obvious tricks, such as a lowered coverage threshold. The strongest counterweight is of a different kind, though: a judgment of whether the work serves the purpose behind the measure. So who decides what no script can decide?
 
@@ -377,7 +378,7 @@ Much of the advice I read on agentic engineering asks which skill solves problem
 
 ## A code base someone designed
 
-Back to the three email checks from the beginning: with the capability in place, the writing checklist from the teach layer would send the agent to the existing `Email` type before it writes another check, and the judge would be there for the times the checklist fails. The code base would be one someone designed, and the agent would be held to that design. When I look at the code and the docs of `estimate` today, they read the way I would have written them myself.
+Back to the email example from the beginning: with the capability in place, the writing checklist from the teach layer would send the agent to the existing `Email` type before it writes another check, and the judge would be there for the times the checklist fails. The code base would be one someone designed, and the agent would be held to that design. When I look at the code and the docs of `estimate` today, they read the way I would have written them myself.
 
 ## Open questions, and your turn
 

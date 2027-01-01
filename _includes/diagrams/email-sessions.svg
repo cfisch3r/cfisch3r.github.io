@@ -1,0 +1,176 @@
+<svg class="diagram-wide" viewBox="0 0 703 492" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.75" y="0.75" width="211.5" height="490.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="25" cy="26" r="11" style="fill:var(--dg-solid)"/>
+<text x="25" y="30.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">1</text>
+<text x="43" y="31" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Session 1: sign-up</text>
+<text x="16" y="62" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Check input as early</text>
+<text x="16" y="81" font-size="14" font-weight="600" style="fill:var(--dg-ink)">as possible</text>
+<path d="M1.5 98H211.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="16" y="119" font-size="12" font-weight="400" style="fill:var(--dg-sub)">The code base after session 1</text>
+<rect x="8" y="130" width="197" height="190" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="8" y="334" width="197" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="16" y="148" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="16" y="352" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="17" y="225" width="160" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="247.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Sign-up form</text>
+<rect x="121" y="232" width="50" height="22" rx="6" style="fill:var(--dg-correct-txt)"/>
+<text x="146" y="247.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="17" y="365" width="160" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="387.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">User</text>
+<path d="M179 243H189Q195 243 195 249V377Q195 383 189 383H187" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M189 378L180 383L189 388Z" style="fill:var(--dg-line)"/>
+<text x="16" y="434" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="16" y="454" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">A domain rule in</text>
+<text x="16" y="472" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">the UI layer</text>
+<path d="M218 26H232" style="fill:none;stroke:var(--dg-ink);stroke-width:2.5"/>
+<path d="M231 20L241 26L231 32Z" style="fill:var(--dg-ink)"/>
+<rect x="245.75" y="0.75" width="211.5" height="490.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="270" cy="26" r="11" style="fill:var(--dg-solid)"/>
+<text x="270" y="30.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">2</text>
+<text x="288" y="31" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Session 2: preferences</text>
+<text x="261" y="62" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Put business rules into</text>
+<text x="261" y="81" font-size="14" font-weight="600" style="fill:var(--dg-ink)">the domain layer</text>
+<path d="M246.5 98H456.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="261" y="119" font-size="12" font-weight="400" style="fill:var(--dg-sub)">The code base after session 2</text>
+<rect x="253" y="130" width="197" height="190" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="253" y="334" width="197" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="261" y="148" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="261" y="352" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="261.75" y="224.75" width="160.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="271" y="247.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Sign-up form</text>
+<rect x="366" y="232" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="391" y="247.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="262" y="273" width="160" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="271" y="295.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Preferences page</text>
+<rect x="261.75" y="364.75" width="160.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="271" y="387.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">User</text>
+<rect x="366" y="372" width="50" height="22" rx="6" style="fill:var(--dg-correct-txt)"/>
+<text x="391" y="387.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<path d="M424 243H434Q440 243 440 249V377Q440 383 434 383H432" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M434 378L425 383L434 388Z" style="fill:var(--dg-line)"/>
+<path d="M379 311V355" style="fill:none;stroke:var(--dg-correct-txt);stroke-width:2"/>
+<path d="M374 354L379 363L384 354Z" style="fill:var(--dg-correct-txt)"/>
+<text x="261" y="434" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="261" y="454" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">The same rule in</text>
+<text x="261" y="472" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">two places</text>
+<path d="M463 26H477" style="fill:none;stroke:var(--dg-ink);stroke-width:2.5"/>
+<path d="M476 20L486 26L476 32Z" style="fill:var(--dg-ink)"/>
+<rect x="490.75" y="0.75" width="211.5" height="490.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="515" cy="26" r="11" style="fill:var(--dg-solid)"/>
+<text x="515" y="30.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">3</text>
+<text x="533" y="31" font-size="14" font-weight="700" style="fill:var(--dg-ink)">Session 3: invitations</text>
+<text x="506" y="62" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Reuse what</text>
+<text x="506" y="81" font-size="14" font-weight="600" style="fill:var(--dg-ink)">already exists</text>
+<path d="M491.5 98H701.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="506" y="119" font-size="12" font-weight="400" style="fill:var(--dg-sub)">The code base after session 3</text>
+<rect x="498" y="130" width="197" height="190" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="498" y="334" width="197" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="506" y="148" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="506" y="352" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="507" y="157" width="160" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="516" y="179.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Invitation page</text>
+<rect x="506.75" y="224.75" width="160.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="516" y="247.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Sign-up form</text>
+<rect x="611" y="232" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="636" y="247.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="506.75" y="272.75" width="160.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="516" y="295.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Preferences page</text>
+<rect x="506.75" y="364.75" width="160.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="516" y="387.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">User</text>
+<rect x="611" y="372" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="636" y="387.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<path d="M669 243H679Q685 243 685 249V377Q685 383 679 383H677" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M679 378L670 383L679 388Z" style="fill:var(--dg-line)"/>
+<path d="M624 311V355" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M619 354L624 363L629 354Z" style="fill:var(--dg-line)"/>
+<path d="M636 195V223" style="fill:none;stroke:var(--dg-prevent-fill);stroke-width:3"/>
+<path d="M630 221L636 232L642 221Z" style="fill:var(--dg-prevent-fill)"/>
+<text x="506" y="434" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="506" y="454" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">One page depends</text>
+<text x="506" y="472" font-size="13.5" font-weight="700" style="fill:var(--dg-prevent-txt)">on another page</text>
+</svg>
+<svg class="diagram-narrow" viewBox="0 0 300 1188" role="img" aria-label="{{ include.alt | escape }}" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.75" y="0.75" width="298.5" height="318.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="25" cy="26" r="11" style="fill:var(--dg-solid)"/>
+<text x="25" y="30.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">1</text>
+<text x="43" y="31" font-size="15" font-weight="700" style="fill:var(--dg-ink)">Session 1: sign-up</text>
+<text x="16" y="58" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Check input as early as possible</text>
+<path d="M1.5 72H298.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="16" y="93" font-size="12.5" font-weight="400" style="fill:var(--dg-sub)">The code base after session 1</text>
+<rect x="8" y="104" width="284" height="74" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="8" y="192" width="284" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="16" y="122" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="16" y="210" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="17" y="131" width="247" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="153.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Sign-up form</text>
+<rect x="208" y="138" width="50" height="22" rx="6" style="fill:var(--dg-correct-txt)"/>
+<text x="233" y="153.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="17" y="223" width="247" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="245.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">User</text>
+<path d="M266 149H276Q282 149 282 155V235Q282 241 276 241H274" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M276 236L267 241L276 246Z" style="fill:var(--dg-line)"/>
+<text x="16" y="292" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="16" y="310" font-size="14" font-weight="700" style="fill:var(--dg-prevent-txt)">A domain rule in the UI layer</text>
+<path d="M150 325V339" style="fill:none;stroke:var(--dg-ink);stroke-width:2.5"/>
+<path d="M144 338L150 348L156 338Z" style="fill:var(--dg-ink)"/>
+<rect x="0.75" y="352.75" width="298.5" height="366.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="25" cy="378" r="11" style="fill:var(--dg-solid)"/>
+<text x="25" y="382.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">2</text>
+<text x="43" y="383" font-size="15" font-weight="700" style="fill:var(--dg-ink)">Session 2: preferences</text>
+<text x="16" y="410" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Put business rules into the domain layer</text>
+<path d="M1.5 424H298.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="16" y="445" font-size="12.5" font-weight="400" style="fill:var(--dg-sub)">The code base after session 2</text>
+<rect x="8" y="456" width="284" height="122" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="8" y="592" width="284" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="16" y="474" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="16" y="610" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="16.75" y="482.75" width="247.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="26" y="505.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Sign-up form</text>
+<rect x="208" y="490" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="233" y="505.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="17" y="531" width="247" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="553.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Preferences page</text>
+<rect x="16.75" y="622.75" width="247.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="26" y="645.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">User</text>
+<rect x="208" y="630" width="50" height="22" rx="6" style="fill:var(--dg-correct-txt)"/>
+<text x="233" y="645.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<path d="M266 501H276Q282 501 282 507V635Q282 641 276 641H274" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M276 636L267 641L276 646Z" style="fill:var(--dg-line)"/>
+<path d="M221 569V613" style="fill:none;stroke:var(--dg-correct-txt);stroke-width:2"/>
+<path d="M216 612L221 621L226 612Z" style="fill:var(--dg-correct-txt)"/>
+<text x="16" y="692" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="16" y="710" font-size="14" font-weight="700" style="fill:var(--dg-prevent-txt)">The same rule in two places</text>
+<path d="M150 725V739" style="fill:none;stroke:var(--dg-ink);stroke-width:2.5"/>
+<path d="M144 738L150 748L156 738Z" style="fill:var(--dg-ink)"/>
+<rect x="0.75" y="752.75" width="298.5" height="434.5" rx="9.25" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<circle cx="25" cy="778" r="11" style="fill:var(--dg-solid)"/>
+<text x="25" y="782.7" font-size="13" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">3</text>
+<text x="43" y="783" font-size="15" font-weight="700" style="fill:var(--dg-ink)">Session 3: invitations</text>
+<text x="16" y="810" font-size="14" font-weight="600" style="fill:var(--dg-ink)">Reuse what already exists</text>
+<path d="M1.5 824H298.5" style="fill:none;stroke:var(--dg-cell-line);stroke-width:1"/>
+<text x="16" y="845" font-size="12.5" font-weight="400" style="fill:var(--dg-sub)">The code base after session 3</text>
+<rect x="8" y="856" width="284" height="190" rx="7" style="fill:var(--dg-report-tint)"/>
+<rect x="8" y="1060" width="284" height="78" rx="7" style="fill:var(--dg-report-tint)"/>
+<text x="16" y="874" font-size="12" font-weight="600" style="fill:var(--dg-sub)">UI layer</text>
+<text x="16" y="1078" font-size="12" font-weight="600" style="fill:var(--dg-sub)">Domain layer</text>
+<rect x="17" y="883" width="247" height="36" rx="7" style="fill:var(--dg-correct-tint);stroke:var(--dg-correct-tb);stroke-width:2"/>
+<text x="26" y="905.8" font-size="13" font-weight="700" style="fill:var(--dg-correct-txt)">Invitation page</text>
+<rect x="16.75" y="950.75" width="247.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="26" y="973.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Sign-up form</text>
+<rect x="208" y="958" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="233" y="973.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<rect x="16.75" y="998.75" width="247.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="26" y="1021.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">Preferences page</text>
+<rect x="16.75" y="1090.75" width="247.5" height="36.5" rx="7" style="fill:var(--dg-page);stroke:var(--dg-pill-line);stroke-width:1.5"/>
+<text x="26" y="1113.8" font-size="13" font-weight="600" style="fill:var(--dg-ink)">User</text>
+<rect x="208" y="1098" width="50" height="22" rx="6" style="fill:var(--dg-solid)"/>
+<text x="233" y="1113.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:var(--dg-on-solid)">check</text>
+<path d="M266 969H276Q282 969 282 975V1103Q282 1109 276 1109H274" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M276 1104L267 1109L276 1114Z" style="fill:var(--dg-line)"/>
+<path d="M221 1037V1081" style="fill:none;stroke:var(--dg-line);stroke-width:2"/>
+<path d="M216 1080L221 1089L226 1080Z" style="fill:var(--dg-line)"/>
+<path d="M233 921V949" style="fill:none;stroke:var(--dg-prevent-fill);stroke-width:3"/>
+<path d="M227 947L233 958L239 947Z" style="fill:var(--dg-prevent-fill)"/>
+<text x="16" y="1160" font-size="12" font-weight="400" style="fill:var(--dg-sub)">leaves behind</text>
+<text x="16" y="1178" font-size="14" font-weight="700" style="fill:var(--dg-prevent-txt)">One page depends on another page</text>
+</svg>
